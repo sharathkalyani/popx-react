@@ -1,0 +1,188 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #e9e9e9;
+}
+
+.outer-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.mobile-container {
+  width: 375px;
+  min-height: 812px;
+  background: #f7f7f7;
+  box-shadow: 0 0 25px rgba(0,0,0,0.1);
+  padding: 25px;
+}
+
+.welcome-page {
+  height: 760px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.welcome-page h1,
+.page h1 {
+  font-size: 34px;
+  margin-bottom: 15px;
+  color: #1d1d1d;
+}
+
+.welcome-page p,
+.subtitle {
+  color: #6d6d6d;
+  line-height: 1.5;
+  margin-bottom: 30px;
+}
+
+.btn-group {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.custom-btn {
+  border: none;
+  padding: 16px;
+  border-radius: 8px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.input-group {
+  position: relative;
+}
+
+.input-group label {
+  position: absolute;
+  top: -10px;
+  left: 15px;
+  background: #f7f7f7;
+  padding: 0 6px;
+  color: #6C25FF;
+  font-size: 14px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 18px 15px;
+  border-radius: 8px;
+  border: 1px solid #cfcfcf;
+  font-size: 16px;
+  outline: none;
+}
+
+.radio-section p {
+  margin-bottom: 10px;
+}
+
+.radio-options {
+  display: flex;
+  gap: 20px;
+}
+
+.bottom-btn {
+  margin-top: auto;
+}
+
+.account-page h2 {
+  margin-bottom: 25px;
+}
+
+.profile-box {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.profile-img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.profile-img-blank {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background: #e6e6e6;
+  border: 2px solid #d0d0d0;
+}
+
+.description {
+  line-height: 1.8;
+  color: #333;
+}
+
+/* Account page edits */
+.profile-details {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.edit-row {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.text-input {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #d0d0d0;
+  font-size: 15px;
+}
+
+.description-edit label {
+  display: block;
+  margin-bottom: 8px;
+  color: #6C25FF;
+}
+
+.description-edit textarea {
+  width: 100%;
+  border-radius: 8px;
+  border: 1px solid #d0d0d0;
+  padding: 12px;
+  font-size: 15px;
+}
+
+.save-msg {
+  margin-top: 12px;
+  color: #2a8a2a;
+  font-weight: bold;
+}
+
+.error-msg {
+  margin-top: 10px;
+  color: #c32d2d;
+  font-weight: 600;
+}
+
+.fixed-text {
+  padding: 10px 12px;
+  background: #fff;
+  border: 1px solid #e6e6e6;
+  border-radius: 8px;
+  font-size: 15px;
+}
